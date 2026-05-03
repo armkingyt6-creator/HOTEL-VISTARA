@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Vistara | Luxury Stay in Tiruppur</title>
+    <meta name="description" content="A highly rated hotel offering premium rooms, friendly service, and a convenient location in Velampalayam, Tiruppur. Experience comfort and luxury.">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-hotel" style="color: var(--gold-accent);"></i>
+                HOTEL<span>VISTARA</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#about">About</a>
+                <a href="#rooms">Rooms</a>
+                <a href="#features">Why Us</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact" class="btn btn-primary" style="padding: 8px 20px;">Book Now</a>
+            </nav>
+            <div class="mobile-menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <img src="assets/hero.png" alt="Hotel Vistara Luxury Exterior" class="hero-img">
+        <div class="hero-content">
+            <h1>Experience Comfort & Luxury in the Heart of Tiruppur</h1>
+            <p>Rated 4.8★ by 400+ guests for exceptional hospitality and comfort. A peaceful, safe, and comfortable home away from home.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Book Your Stay Now</a>
+                <a href="#rooms" class="btn btn-outline">Check Availability</a>
+            </div>
+            <div class="trust-badges">
+                <div class="badge"><i class="fa-solid fa-star" style="color: var(--gold-accent);"></i> 4.8 Rating</div>
+                <div class="badge"><i class="fa-solid fa-location-dot" style="color: var(--gold-accent);"></i> Prime Location</div>
+                <div class="badge"><i class="fa-solid fa-bed" style="color: var(--gold-accent);"></i> Clean & Comfortable</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding about" id="about">
+        <div class="container about-grid">
+            <div class="about-content">
+                <h2 class="section-title" style="text-align: left;">Welcome to Hotel Vistara</h2>
+                <p>Located in the bustling center of Velampalayam, Tiruppur, Hotel Vistara offers an oasis of calm and luxury for business professionals, families, and couples alike.</p>
+                <p>We pride ourselves on our impeccable cleanliness, state-of-the-art amenities, and a warm, friendly reception team that is available 24/7 to ensure your stay is flawless. Whether you're here for the thriving textile industry or a relaxing family getaway, we provide a 5-star service experience at an affordable local price.</p>
+                <div class="highlight-box">
+                    <p>"Trusted by hundreds of returning guests who call us their home away from home in Tiruppur."</p>
+                </div>
+            </div>
+            <div class="about-img">
+                <!-- Using deluxe room as an elegant interior shot for the about section -->
+                <img src="assets/deluxe.png" alt="Hotel Vistara Reception Area">
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="section-padding rooms" id="rooms">
+        <div class="container">
+            <h2 class="section-title">Our Premium Rooms</h2>
+            <p class="section-subtitle">Designed for your utmost comfort and relaxation.</p>
+            
+            <div class="rooms-grid">
+                <!-- Deluxe Room -->
+                <div class="room-card">
+                    <div class="room-img-container">
+                        <img src="assets/deluxe.png" alt="Deluxe Room" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3>Deluxe Room</h3>
+                        <div class="amenities">
+                            <span class="amenity"><i class="fa-solid fa-wifi"></i> Free Wi-Fi</span>
+                            <span class="amenity"><i class="fa-solid fa-snowflake"></i> AC</span>
+                            <span class="amenity"><i class="fa-solid fa-tv"></i> Smart TV</span>
+                        </div>
+                        <p style="color: var(--text-light); margin-bottom: 20px; font-size: 0.95rem;">Perfect for couples or solo travelers seeking a plush, relaxing environment after a long day.</p>
+                        <div class="room-price-book">
+                            <div class="price">₹1,999 <span>/ night</span></div>
+                            <a href="#contact" class="btn btn-primary" style="padding: 8px 20px;">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family Room -->
+                <div class="room-card">
+                    <div class="room-img-container">
+                        <img src="assets/family.png" alt="Family Room" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3>Family Room</h3>
+                        <div class="amenities">
+                            <span class="amenity"><i class="fa-solid fa-wifi"></i> Free Wi-Fi</span>
+                            <span class="amenity"><i class="fa-solid fa-snowflake"></i> AC</span>
+                            <span class="amenity"><i class="fa-solid fa-users"></i> Sleeps 4</span>
+                        </div>
+                        <p style="color: var(--text-light); margin-bottom: 20px; font-size: 0.95rem;">Spacious and comfortable, ideal for families needing a safe, welcoming space to unwind together.</p>
+                        <div class="room-price-book">
+                            <div class="price">₹2,999 <span>/ night</span></div>
+                            <a href="#contact" class="btn btn-primary" style="padding: 8px 20px;">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Stay Room -->
+                <div class="room-card">
+                    <div class="room-img-container">
+                        <!-- Reusing family or deluxe for business given the constraints -->
+                        <img src="assets/deluxe.png" alt="Business Stay Room" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3>Business Suite</h3>
+                        <div class="amenities">
+                            <span class="amenity"><i class="fa-solid fa-wifi"></i> Fast Wi-Fi</span>
+                            <span class="amenity"><i class="fa-solid fa-laptop"></i> Work Desk</span>
+                            <span class="amenity"><i class="fa-solid fa-mug-hot"></i> Coffee</span>
+                        </div>
+                        <p style="color: var(--text-light); margin-bottom: 20px; font-size: 0.95rem;">Tailored for the modern professional. Includes a dedicated workspace and premium amenities.</p>
+                        <div class="room-price-book">
+                            <div class="price">₹2,499 <span>/ night</span></div>
+                            <a href="#contact" class="btn btn-primary" style="padding: 8px 20px;">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-padding features" id="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <p class="section-subtitle">Experience the difference of true hospitality.</p>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fa-solid fa-clock feature-icon"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Available anytime for guests with flexible check-in & check-out.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-map-location-dot feature-icon"></i>
+                    <h3>Prime Location</h3>
+                    <p>Located on Avinashi Main Rd, easy access to transport and landmarks.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-shield-halved feature-icon"></i>
+                    <h3>Safe & Secure</h3>
+                    <p>A highly secure, family-friendly environment with safe parking.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-face-smile feature-icon"></i>
+                    <h3>Friendly Staff</h3>
+                    <p>Our reception staff is known for their warm and helpful service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section-padding reviews" id="reviews">
+        <div class="container">
+            <h2 class="section-title">Guest Experiences</h2>
+            <p class="section-subtitle">Don't just take our word for it. Here is what our 400+ guests have to say.</p>
+            
+            <div class="reviews-slider">
+                <div class="review-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Absolutely loved my stay! The rooms are exceptionally clean and the staff is incredibly friendly. Easily the best hotel in Tiruppur for the price."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">S</div>
+                        <div class="reviewer-info">
+                            <h4>Suresh Kumar</h4>
+                            <p>Business Traveler</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="review-text">"A perfect family stay. Very safe, comfortable, and the location is highly convenient. Will definitely be returning next time we visit the city."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">M</div>
+                        <div class="reviewer-info">
+                            <h4>Meena R.</h4>
+                            <p>Family Stay</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Top-notch hospitality! The reception team was so accommodating with our late check-in. The room felt very premium and the bed was super comfy."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">V</div>
+                        <div class="reviewer-info">
+                            <h4>Vikram S.</h4>
+                            <p>Couple Stay</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section-padding contact" id="contact">
+        <div class="container contact-grid">
+            <div>
+                <h2 class="section-title" style="text-align: left;">Plan Your Stay</h2>
+                <p style="margin-bottom: 30px; color: var(--text-light);">Reach out to us directly for the best rates and personalized service.</p>
+                
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="info-content">
+                            <h3>Location</h3>
+                            <p>Avinashi Main Rd, Periyar Colony, Velampalayam, Tiruppur, Tamil Nadu 641652</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info-content">
+                            <h3>Phone</h3>
+                            <a href="tel:07598381666">075983 81666</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="info-content">
+                            <h3>Email</h3>
+                            <a href="mailto:info@hotelvistara.in">info@hotelvistara.in</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-buttons">
+                    <a href="tel:07598381666" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Call Now</a>
+                    <a href="https://wa.me/917598381666" target="_blank" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                
+                <div style="margin-top: 40px; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                    <iframe class="location-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15661.163351988185!2d77.3182811!3d11.128766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba907ab8687a2a7%3A0xc3b83c5e8f49c0d9!2sVelampalayam%2C%20Tiruppur%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+            <div class="booking-form">
+                <h3>Request a Booking</h3>
+                <form id="inquiryForm" onsubmit="event.preventDefault(); alert('Thank you! Your inquiry has been sent. Our team will contact you shortly.');">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dates">Check-in Date</label>
+                        <input type="date" id="dates" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="roomType">Room Type</label>
+                        <select id="roomType" class="form-control" required>
+                            <option value="">Select a room...</option>
+                            <option value="deluxe">Deluxe Room</option>
+                            <option value="family">Family Room</option>
+                            <option value="business">Business Suite</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">HOTEL<span>VISTARA</span></div>
+                    <p class="footer-text">Comfort. Luxury. Perfect Stay in the Heart of Tiruppur. Rated 4.8★ for exceptional hospitality.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#rooms">Our Rooms</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li style="display: flex; gap: 10px; color: rgba(255,255,255,0.7);"><i class="fa-solid fa-location-dot" style="margin-top: 5px;"></i> Avinashi Main Rd, Velampalayam, Tiruppur 641652</li>
+                        <li><a href="tel:07598381666"><i class="fa-solid fa-phone"></i> 075983 81666</a></li>
+                        <li><a href="mailto:info@hotelvistara.in"><i class="fa-solid fa-envelope"></i> info@hotelvistara.in</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hotel Vistara. All Rights Reserved. Designed for premium comfort.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
